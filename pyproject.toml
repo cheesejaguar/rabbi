@@ -7,11 +7,11 @@ license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
     # Web framework and server
-    "fastapi>=0.109.0",
+    "fastapi>=0.165.0",
     "uvicorn[standard]>=0.27.0",
     "pydantic>=2.8.2",
-    "pydantic-settings>=2.1.0",
-    "python-dotenv>=1.0.0",
+    "pydantic-settings>=2.14.4",
+    "python-dotenv>=1.2.4",
     # AI/LLM client libraries
     "openai>=1.0.0",            # OpenAI-compatible client (used with OpenRouter)
     "httpx>=0.28.0",            # Async HTTP client for API calls
